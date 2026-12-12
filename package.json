@@ -1,0 +1,17 @@
+{
+  "name": "ai-restaurant-menu-generator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently npm:w:dev npm:s:dev",
+    "w:dev": "cd client && npm run dev",
+    "s:dev": "cd server && npm start",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
