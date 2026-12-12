@@ -1,4 +1,4 @@
-const API_BASE = '/api'
+const API_BASE = 'https://menu-generator-production-9e42ede7.up.railway.app/api'
 
 export const fetchMenuTemplates = async () => {
   const res = await fetch(`${API_BASE}/menu-templates`)
